@@ -13,7 +13,7 @@ public class DemoController {
 
     //constructor injection
     @Autowired
-    public DemoController(@Qualifier("greekChef") Chef theChef) {
+    public DemoController(@Qualifier("greekRestaurantChef") Chef theChef) {
 
         myChef = theChef;
         System.out.println("In constructor: " + getClass().getSimpleName());
